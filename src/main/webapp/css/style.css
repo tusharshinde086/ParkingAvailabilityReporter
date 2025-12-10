@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #eef1f5;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 850px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+.btn {
+    background: #007bff;
+    color: #fff;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin: 4px;
+    display: inline-block;
+}
+
+.btn.secondary {
+    background: #6c757d;
+}
+
+.btn.small {
+    font-size: 12px;
+    padding: 4px 10px;
+}
+
+.btn.danger {
+    background: #dc3545;
+}
+
+.form-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.data-table th, .data-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.data-table th {
+    background: #f8f9fa;
+}

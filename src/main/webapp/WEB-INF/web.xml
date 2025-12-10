@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+                             http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+    <display-name>ParkingAvailabilityReporter</display-name>
+
+    <!-- Add Report -->
+    <servlet>
+        <servlet-name>AddReportServlet</servlet-name>
+        <servlet-class>com.parkingreporter.controller.AddReportServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddReportServlet</servlet-name>
+        <url-pattern>/addReport</url-pattern>
+    </servlet-mapping>
+
+    <!-- View Reports -->
+    <servlet>
+        <servlet-name>ViewReportsServlet</servlet-name>
+        <servlet-class>com.parkingreporter.controller.ViewReportsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewReportsServlet</servlet-name>
+        <url-pattern>/viewReports</url-pattern>
+    </servlet-mapping>
+
+    <!-- Edit Report -->
+    <servlet>
+        <servlet-name>EditReportServlet</servlet-name>
+        <servlet-class>com.parkingreporter.controller.EditReportServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EditReportServlet</servlet-name>
+        <url-pattern>/editReport</url-pattern>
+    </servlet-mapping>
+
+    <!-- Update Report -->
+    <servlet>
+        <servlet-name>UpdateReportServlet</servlet-name>
+        <servlet-class>com.parkingreporter.controller.UpdateReportServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateReportServlet</servlet-name>
+        <url-pattern>/updateReport</url-pattern>
+    </servlet-mapping>
+
+    <!-- Delete Report -->
+    <servlet>
+        <servlet-name>DeleteReportServlet</servlet-name>
+        <servlet-class>com.parkingreporter.controller.DeleteReportServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteReportServlet</servlet-name>
+        <url-pattern>/deleteReport</url-pattern>
+    </servlet-mapping>
+
+    <!-- Default Page -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>
